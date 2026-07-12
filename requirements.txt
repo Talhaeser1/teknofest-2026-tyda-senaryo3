@@ -1,0 +1,7 @@
+# TEKNOFEST 2026 TYDA Senaryo 3 - Bagimliliklar
+# Tum kutuphaneler acik kaynak (sartname uyumlu).
+#
+
+opencv-python>=4.8.0    # video okuma, hareket maskesi, kare isleme
+numpy>=1.24.0           # kare/matris islemleri
+requests>=2.31.0        # Ollama HTTP API (uzak veya lokal)

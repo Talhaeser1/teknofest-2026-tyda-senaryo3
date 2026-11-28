@@ -1,3 +1,20 @@
+# Video Analysis and Decision-Support Agent (TEKNOFEST 2026, AI Language Agents Competition, Scenario 3)
+
+An agent-based video analysis system that runs entirely on local hardware. The pipeline:
+1. Samples keyframes adaptively and applies motion masking.
+2. Describes the scenes with a vision-language model (Qwen3-VL).
+3. Rates the risk with a deterministic, rule-based engine.
+4. Uses an LLM agent (Qwen2.5) to choose response tools dynamically. The 8 tools are simulated (alarm, medical, fire services, etc.).
+5. Writes Turkish summaries and a structured JSON output.
+
+The models are served through Ollama; no external APIs are used.
+
+**Technology:** Python, Ollama, Qwen3-VL, Qwen2.5, OpenCV.
+
+The detailed documentation below is in Turkish.
+
+---
+
 # TEKNOFEST 2026 — Yapay Zeka Dil Ajanları Yarışması (Senaryo 3)
 
 ## Video Analiz ve Karar Destek Ajanı
